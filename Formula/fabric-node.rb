@@ -1,21 +1,21 @@
 class FabricNode < Formula
   desc "The fabric command: run the node, pair nodes, and make, run, suspend, move and resume jobs"
   homepage "https://github.com/EfeDurmaz16/fabric"
-  version "0.3.0"
+  version "0.4.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/EfeDurmaz16/fabric/releases/download/v0.3.0/fabric-aarch64-apple-darwin.tar.gz"
-      sha256 "ad6056ddeaa1f59f9aa5bf929d814da60d95ea38895b4a8de8fedbe3f7df04e4"
+      url "https://github.com/EfeDurmaz16/fabric/releases/download/v0.4.0/fabric-aarch64-apple-darwin.tar.gz"
+      sha256 "21f4819242fa282dba34d72e1967754dc1b1682e370e24316bf08f49b0d82daf"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/EfeDurmaz16/fabric/releases/download/v0.3.0/fabric-x86_64-apple-darwin.tar.gz"
-      sha256 "e66b431098790b2405113f4918911132d7d28020ed0056eb01a6a9aeb3ac08ae"
+      url "https://github.com/EfeDurmaz16/fabric/releases/download/v0.4.0/fabric-x86_64-apple-darwin.tar.gz"
+      sha256 "9e6b2505eec17e2b900de51f096700a7e888e20d79c803fc2454f6a6a977578c"
     end
   end
   if OS.linux?
     if Hardware::CPU.intel?
-      url "https://github.com/EfeDurmaz16/fabric/releases/download/v0.3.0/fabric-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7dba757ecb8ab96b3c2f3588612e676bfda9780e15e67a2de240fe28f926ddf5"
+      url "https://github.com/EfeDurmaz16/fabric/releases/download/v0.4.0/fabric-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "867f547975d025642b80f835362179fe44590a0817d326bc15169b51dcedc646"
     end
   end
   license "MIT"
