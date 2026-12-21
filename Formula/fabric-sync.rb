@@ -1,21 +1,21 @@
 class FabricSync < Formula
   desc "Push and pull a working tree, with its uncommitted work and its caches, to a directory or over SSH or Herdr"
   homepage "https://github.com/EfeDurmaz16/fabric"
-  version "0.4.0"
+  version "0.5.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/EfeDurmaz16/fabric/releases/download/v0.4.0/fabric-sync-aarch64-apple-darwin.tar.gz"
-      sha256 "ba740388ffb9a7649361e5deadebcc77addcfd6b81da914a217efc3afb7981af"
+      url "https://github.com/EfeDurmaz16/fabric/releases/download/v0.5.0/fabric-sync-aarch64-apple-darwin.tar.gz"
+      sha256 "79fba93eabee65821d122bb0f072a6661a9d069087c190a4974a14e7e3e90ef8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/EfeDurmaz16/fabric/releases/download/v0.4.0/fabric-sync-x86_64-apple-darwin.tar.gz"
-      sha256 "e69aa87492e73e7ff6f1aee5104074e4d7ef3a684c5ee60cbeed4f9bf1e1779d"
+      url "https://github.com/EfeDurmaz16/fabric/releases/download/v0.5.0/fabric-sync-x86_64-apple-darwin.tar.gz"
+      sha256 "b1888d2e2f5f377d74941dd4391f22d9786a4c98af4c18b66fb1544fd5b4bf0d"
     end
   end
   if OS.linux?
     if Hardware::CPU.intel?
-      url "https://github.com/EfeDurmaz16/fabric/releases/download/v0.4.0/fabric-sync-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "40361d6c8437136c1c850b4613208b72c4a7120049af219ab5116bf8250d87fc"
+      url "https://github.com/EfeDurmaz16/fabric/releases/download/v0.5.0/fabric-sync-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "db72df757d6d701ff619dfadc9078f76dbb4d7f290a3f82a27d61546c1bee659"
     end
   end
   license "MIT"
